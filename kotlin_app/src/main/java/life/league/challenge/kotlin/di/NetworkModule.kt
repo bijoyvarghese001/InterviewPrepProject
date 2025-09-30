@@ -6,6 +6,7 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
 import life.league.challenge.kotlin.data.api.Api
+import life.league.challenge.kotlin.data.local.AppDatabase
 import life.league.challenge.kotlin.data.repository.IHomeRepository
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
@@ -36,5 +37,5 @@ object NetworkModule {
 
     @Provides
     @Singleton
-    fun provideRepository(api: Api): IHomeRepository = HomeRepository(api)
+    fun provideRepository(api: Api, db: AppDatabase): IHomeRepository = HomeRepository(api,db)
 }

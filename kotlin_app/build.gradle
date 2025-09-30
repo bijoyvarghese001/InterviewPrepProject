@@ -68,6 +68,11 @@ dependencies {
     // Hilt
     implementation "com.google.dagger:hilt-android:2.47"
     implementation 'com.google.android.ads:mediation-test-suite:3.0.0'
+   // implementation 'androidx.room:room-common-jvm:2.8.1'
+   // implementation 'androidx.room:room-runtime-android:2.8.1'
+    implementation "androidx.room:room-runtime:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1" // for coroutines support
+    kapt "androidx.room:room-compiler:2.6.1"       // annotation processor
     kapt "com.google.dagger:hilt-compiler:2.47"
 
     testImplementation 'junit:junit:4.13.2'
